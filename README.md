@@ -6,6 +6,8 @@
 
 ---
 
+[View screenshots](#14-user-guide--screenshots) · [Run locally](#20-installation-development--deployment) · [Try the walkthrough](#23-evaluator-walkthrough--5-minute-demo-script)
+
 ## Table of Contents
 
 1. [Executive Summary](#1-executive-summary)
@@ -151,6 +153,8 @@ Users land on `/`, register or log in (`/register`, `/login`), and access `/inbo
 ---
 
 ## 14. User Guide & Screenshots
+
+Start at `/landing`, then open `/register` or `/login`. With the local API running and a test account signed in, follow the interface to `/inbox` and `/dashboard`.
 
 ### Desktop Landing (`1440×900`)
 ![SDC-Level-3 Desktop](docs/screenshots/overview-desktop.png)
