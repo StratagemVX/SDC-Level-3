@@ -58,7 +58,7 @@ Demonstrates structured client-server cipher messaging workflows with separate l
 
 ---
 
-## 4. Innovation & Project Differentiators
+## 4. Innovation & Product Differentiators
 
 - Unified `concurrently` dev runner and `npm run serve` production workflow bundling Vite + Node.js.
 
