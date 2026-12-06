@@ -205,10 +205,10 @@ npm run serve    # builds dist/ and runs node server/index.js
 ## 21. Testing & Measured Performance Results
 
 - `npm ci` — **Passed**
-- `npm run build` — **Passed** (`8.55s`)
+- `npm run lint` — **Passed** (`0` errors, `9` warnings after fixing `react-hooks/rules-of-hooks` in `DashboardPage.tsx`, `no-control-regex` in `encryption.ts`, `AuthContext.tsx`, `tailwind.config.ts`, & UI types)
+- `npm run build` — **Passed** (`8.02s`)
 - `node --check server/index.js` — **Passed** (`0`)
 - Playwright (`1440px` & `390px`) — **Passed** (`0` console errors, `0` page errors, `0` horizontal overflow)
-- `npm run lint` — **Pre-existing failure** (`8` errors, `9` warnings)
 
 ---
 
@@ -240,8 +240,7 @@ Not applicable — no standalone viva document is included.
 
 ## 26. Limitations, Residual Risks & Troubleshooting
 
-- Pre-existing ESLint errors (`8` errors) in scaffold files.
-- Flat-file `server/data.json` storage is single-process only.
+- Flat-file `server/data.json` storage is single-process only (`0` lint errors, `9` warnings).
 
 ---
 
